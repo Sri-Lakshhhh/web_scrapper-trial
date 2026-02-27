@@ -219,4 +219,5 @@ MIT License - Feel free to use and modify
 
 ## Author
 
-Web Scraper Bot Creator - 2026
+Lakshya Srivastava 
+
